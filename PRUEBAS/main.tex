@@ -1,0 +1,51 @@
+\documentclass[a4paper, 12pt, final]{article}
+
+\input{utilidades/preambulo.tex}
+
+\begin{document}
+
+    \section{CARATULA}
+    \luaexec{tex.sprint(f.variables.caratula.edificio)}
+    \newpage
+
+    \tableofcontents
+    \newpage
+
+    \section{DATOS GENERALES}
+    1
+
+    \section{FECHA DE INTERVENCIÓN}
+    1
+
+    \section{DESCRIPCIÓN DE LOS INSTRUMENTOS}
+    \luaexec{tex.sprint(f.variables.descripcion.estaciones)}
+
+    \section{DISPONIBILIDAD DE LOS DATOS}
+    \luaexec{tex.sprint(f.variables.disponibilidad.enlace)}
+
+	\section{ESTADO DEL SISTEMA DE SUMINISTRO ELÉCTRICO}
+    \luaexec{tex.sprint(f.variables.suministro.sotano.marca)}
+
+	\section{ESTADO DEL SENSOR INTERNO}
+    \luaexec{tex.sprint(f.variables.sensor.onda)}
+    \luaexec{tex.sprint(f.variables.sensor.sotano.offset.ext)}
+    \luaexec{tex.sprint(f.variables.sensor.sotano.offset.antes.chz.max)}
+
+	\section{ESTADO DE LOS DISPOSITIVOS DE ALMACENAMIENTO}
+    1
+
+	\section{ESTADO DEL SISTEMA DE TIEMPO}
+    1
+
+	\section{IMÁGENES DE REFERENCIA}
+	1
+
+	\section{FORMATO DE POLOS Y CEROS}
+    \label{sec:formato}
+    1
+
+	\section{FORMAS DE ONDA}
+    \label{sec:formas}
+   	1
+
+\end{document}

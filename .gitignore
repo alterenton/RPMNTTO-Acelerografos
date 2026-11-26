@@ -1,7 +1,9 @@
 *.aux
 *.log
 *.toc
-salida/main.pdf
+*.pdf
 *.out
 *.txt
-scripts/~$sismos.xlsx
+*.xlsx
+*.fls
+*.fdb_latexmk
