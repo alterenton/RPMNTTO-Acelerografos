@@ -26,6 +26,35 @@ return {
                 chn = 337,
                 che = 263
             }
+        },
+        calibracion = {
+            vertical = {
+                cuentas = {
+                    max = 879602,
+                    min = 43522
+                },
+                aceleracion = {
+                    amp = 194.502
+                }
+            },
+            norte = {
+                cuentas = {
+                    max = 809239,
+                    min = -18580
+                },
+                aceleracion = {
+                    amp = 196.214
+                }
+            },
+            este = {
+                cuentas = {
+                    max = 784180,
+                    min = -47680
+                },
+                aceleracion = {
+                    amp = 194.483
+                }
+            }
         }
     }
 }

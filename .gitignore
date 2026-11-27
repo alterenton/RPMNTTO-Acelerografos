@@ -7,3 +7,4 @@
 *.xlsx
 *.fls
 *.fdb_latexmk
+*.pyc

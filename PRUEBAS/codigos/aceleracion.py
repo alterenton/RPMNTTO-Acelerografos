@@ -2,31 +2,7 @@ import obspy
 import numpy as np
 import matplotlib.pyplot as plt
 
-archivos_calibracion = {
-    "solo_uno": r"C:\Users\Hyerson\Documents\Informes_Mantenimientos\RPMNTTO-2026-061__Felizia\DataSotanoFelizia\Calibracion\2026-10-19-1649-04S.CH05N_003.MSEED",
-    "con_tres": {
-        "z": r"C:\Users\Hyerson\Documents\Informes_Mantenimientos\RPMNTTO-2026-065__LosPinos\Sotano\Calibracion\2026-11-09-1849-32S.SI62N_001_HNZ___.SAC",
-        "n": r"C:\Users\Hyerson\Documents\Informes_Mantenimientos\RPMNTTO-2026-065__LosPinos\Sotano\Calibracion\2026-11-09-1849-32S.SI62N_001_HNN___.SAC",
-        "e": r"C:\Users\Hyerson\Documents\Informes_Mantenimientos\RPMNTTO-2026-065__LosPinos\Sotano\Calibracion\2026-11-09-1849-32S.SI62N_001_HNE___.SAC"
-    }
-}
-
-# Modo 0 significa con un archivo de calibracion
-# Modo 1 significa con tres archivos de calibracion
-modo = 1
-
-if modo==0:
-    st = obspy.read(archivos_calibracion["solo_uno"])
-    orden = {
-            "Z": 0,
-            "N": 1,
-            "E": 2
-        }
-    st.traces.sort(key=lambda tr: orden.get(tr.stats.channel[-1], 99))
-else:
-    st = obspy.Stream()
-    for clave, ruta in archivos_calibracion["con_tres"].items():
-        st += obspy.read(ruta)
+from disponibilidad import cargar_calibracion
 
 # ------------------------------------------------------------
 # FACTORES DE CONVERSIÓN
@@ -43,83 +19,95 @@ CUENTAS_A_G = 4.76804e-7
 # 1 Gal = 1 cm/s²
 G_A_GAL = 980.665
 
-fig, axes = plt.subplots(
-    len(st),
-    1,
-    figsize=(12, 7),
-    sharex=True
-)
-
+ejes = {
+    "z": "vertical",
+    "n": "norte",
+    "e": "este"
+}
 resultados = {}
 
-for ax, tr in zip(axes, st):
-    data = tr.data.astype(float)
-    maximo = np.max(data)
-    minimo = np.min(data)
-    
-    amplitud_pp = maximo - minimo
-    amplitud_g = amplitud_pp/2 * CUENTAS_A_G
-    amplitud_gal = amplitud_g * G_A_GAL
-
-    tiempo = tr.times("matplotlib")
-    manager = plt.get_current_fig_manager()
-    manager.window.showMaximized()
-    ax.plot(
-        tiempo,
-        data,
-        linewidth=1.2,
-        label=f"{tr.id}"
+def obtener_aceleracion(nombre_estacion, n):
+    st = cargar_calibracion(nombre_estacion)
+    fig, axes = plt.subplots(
+        len(st),
+        1,
+        figsize=(12, 7),
+        sharex=True
     )
-    ax.set_xlabel("Tiempo [s]")
-    ax.set_ylabel("Aceleración [g]")
-    ax.grid(True, linestyle="--", alpha=0.5)
-    ax.legend()
-    plt.tight_layout()
-    plt.show(block=False)
+    fig.canvas.manager.window.showMaximized()
+    # fig.canvas.manager.window.state("zoomed")
+    for ax, tr in zip(axes, st):
+        data = tr.data.astype(float)
+        maximo = np.max(data)
+        minimo = np.min(data)
+        
+        amplitud_pp = maximo - minimo
+        amplitud_g = amplitud_pp/2 * CUENTAS_A_G
+        amplitud_gal = amplitud_g * G_A_GAL
 
-    puntos = plt.ginput(2, timeout=-1)
-    punto_a, punto_b = puntos
-    if punto_a[1] > punto_b[1]:
-        punto_max = punto_a
-        punto_min = punto_b
-    else:
-        punto_max = punto_b
-        punto_min = punto_a
+        tiempo = tr.times("matplotlib")
+        ax.plot(
+            tiempo,
+            data,
+            linewidth=1.2,
+            label=f"{tr.id}"
+        )
+        ax.set_xlabel("Tiempo [s]")
+        ax.set_ylabel("Aceleración [g]")
+        ax.grid(True, linestyle="--", alpha=0.5)
+        ax.legend()
+        plt.tight_layout()
+        plt.show(block=False)
 
-    tiempo_max, valor_max = punto_max
-    tiempo_min, valor_min = punto_min
+        puntos = plt.ginput(2, timeout=-1)
+        punto_a, punto_b = puntos
+        if punto_a[1] > punto_b[1]:
+            punto_max = punto_a
+            punto_min = punto_b
+        else:
+            punto_max = punto_b
+            punto_min = punto_a
 
-    diferencia_valor = valor_max - valor_min
-    diferencia_g = diferencia_valor/2 * CUENTAS_A_G
-    diferencia_gal = diferencia_g * G_A_GAL
+        tiempo_max, valor_max = punto_max
+        tiempo_min, valor_min = punto_min
 
-    ax.scatter(
-        [tiempo_max],
-        [valor_max],
-        s=60,
-        marker="o",
-        zorder=5
-    )
-    ax.scatter(
-        [tiempo_min],
-        [valor_min],
-        s=60,
-        marker="o",
-        zorder=5
-    )
-    texto = (
-        f"{tr.id}\n"
-        f"Manual: {diferencia_gal:.3f} cm/s2 (gal) | {diferencia_g:.3f} g\n"
-        f"Automático: {amplitud_gal:.3f} cm/s2 (gal) | {amplitud_g:.3f} g"
-    )
-    ax.legend([texto], fontsize=9)
-    plt.draw()
+        diferencia_valor = valor_max - valor_min
+        diferencia_g = diferencia_valor/2 * CUENTAS_A_G
+        diferencia_gal = diferencia_g * G_A_GAL
 
-def aguardar(n):
+        ax.scatter(
+            [tiempo_max],
+            [valor_max],
+            s=60,
+            marker="o",
+            zorder=5
+        )
+        ax.scatter(
+            [tiempo_min],
+            [valor_min],
+            s=60,
+            marker="o",
+            zorder=5
+        )
+        texto = (
+            f"{tr.id}\n"
+            f"Manual: {diferencia_gal:.3f} cm/s2 (gal) | {diferencia_g:.3f} g\n"
+            f"Automático: {amplitud_gal:.3f} cm/s2 (gal) | {amplitud_g:.3f} g"
+        )
+        ax.legend([texto], fontsize=9)
+        plt.draw()
+
+        componente = ejes[tr.stats.channel[-1].lower()]
+        resultados[componente] = float(diferencia_gal)
+
     if n == 0:
         plt.tight_layout()
-        plt.show()
+        plt.show(block=True)
+        plt.close(fig)
     else:
         fig.savefig("aceleracion.png", bbox_inches="tight")
+    
+    return resultados
 
-aguardar(1)
+if __name__ == "__main__":
+    obtener_aceleracion("sotano", 0)

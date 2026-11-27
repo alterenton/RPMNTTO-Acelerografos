@@ -2,6 +2,15 @@
 
 \input{utilidades/preambulo.tex}
 
+\newcommand{\CalibracionVerticalCuentasMin}[1]{\luaexec{tex.sprint(f.variables.sensor.#1.calibracion.vertical.cuentas.min)}}
+\newcommand{\CalNorCueMax}[1]{\luaexec{tex.sprint(f.variables.sensor.#1.calibracion.norte.cuentas.max)}}
+\newcommand{\CalCue}[3]{%
+    \luaexec{tex.sprint(f.variables.sensor.#1.calibracion.#2.cuentas.#3)}%
+}
+\newcommand{\Sum}[3]{%
+    \luaexec{tex.sprint(f.variables.suministro.#1.#2.#3)}%
+}
+
 \begin{document}
 
     \section{CARATULA}
@@ -25,11 +34,30 @@
 
 	\section{ESTADO DEL SISTEMA DE SUMINISTRO ELÉCTRICO}
     \luaexec{tex.sprint(f.variables.suministro.sotano.marca)}
+        \foreach \campo in {marca,modelo,capacidad,vin,vout,areg}{%
+        \texttt{\campo}: \Sum{sotano}{fuente}{\campo}\par
+    }
 
 	\section{ESTADO DEL SENSOR INTERNO}
     \luaexec{tex.sprint(f.variables.sensor.onda)}
     \luaexec{tex.sprint(f.variables.sensor.sotano.offset.ext)}
     \luaexec{tex.sprint(f.variables.sensor.sotano.offset.antes.chz.max)}
+    \luaexec{tex.sprint(f.variables.sensor.sotano.eficaz.antes.chz)}
+    \luaexec{tex.sprint(f.variables.sensor.sotano.calibracion.vertical.cuentas.max)}
+
+    \CalibracionVerticalCuentasMin{sotano}
+
+    \CalNorCueMax{sotano}
+
+    \CalCue{sotano}{vertical}{min}
+    \CalCue{sotano}{norte}{max}
+
+    \foreach \eje in {vertical, norte, este}{
+        \foreach \limite in {max, min}{
+            \texttt{\eje, \limite}:
+            \CalCue{sotano}{\eje}{\limite}\par
+        }
+    }
 
 	\section{ESTADO DE LOS DISPOSITIVOS DE ALMACENAMIENTO}
     1
@@ -38,7 +66,11 @@
     1
 
 	\section{IMÁGENES DE REFERENCIA}
-	1
+	\subsection{ESTACIÓN ACELEROMÉTRICA \MakeUppercase{\luadirect{tex.sprint(f.variables.descripcion.sotano.ubicacion)}}}
+    \subsubsection{DATOS DISPONIBLES}
+    \begin{longtblr}{colspec={X}}
+        %\adjincludegraphics[width=\linewidth]{graficas/sotano/disponibilidad} \\
+    \end{longtblr}
 
 	\section{FORMATO DE POLOS Y CEROS}
     \label{sec:formato}

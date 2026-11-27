@@ -3,6 +3,9 @@ import cv2
 import pytesseract
 import re
 
+from cuentas import obtener_cuentas
+from aceleracion import obtener_aceleracion
+
 arbol_carpetas = Path(__file__).resolve().parents[1]
 imagenes_objetivas = {
     "antes": arbol_carpetas / "pantallazos" / "sotano" / "offset1.png",
@@ -67,6 +70,9 @@ resultados = {
 antes = resultados["antes"]
 despues = resultados["despues"]
 
+cuentas_cal = obtener_cuentas("sotano",0)
+aceleracion_cal = obtener_aceleracion()
+
 contenido_sensor = f"""return {{
     onda = "Cuadrada",
     sotano = {{
@@ -99,29 +105,29 @@ contenido_sensor = f"""return {{
         calibracion = {{
             vertical = {{
                 cuentas = {{
-                    max = nil,
-                    min = nil
+                    max = {cuentas_cal["vertical"]["max"]},
+                    min = {cuentas_cal["vertical"]["min"]}
                 }},
                 aceleracion = {{
-                    amp = nil
+                    amp = {aceleracion_cal["vertical"]:.3f}
                 }}
             }},
             norte = {{
                 cuentas = {{
-                    max = nil,
-                    min = nil
+                    max = {cuentas_cal["norte"]["max"]},
+                    min = {cuentas_cal["norte"]["min"]}
                 }},
                 aceleracion = {{
-                    amp = nil
+                    amp = {aceleracion_cal["norte"]:.3f}
                 }}
             }},
             este = {{
                 cuentas = {{
-                    max = nil,
-                    min = nil
+                    max = {cuentas_cal["este"]["max"]},
+                    min = {cuentas_cal["este"]["min"]}
                 }},
                 aceleracion = {{
-                    amp = nil
+                    amp = {aceleracion_cal["este"]:.3f}
                 }}
             }}
         }}
