@@ -1,0 +1,688 @@
+% -----------
+\subsection{ESTACIÓN ACELEROMÉTRICA \MakeUppercase{\directlua{tex.print(f.variables.descripcion.terreno.ubicacion)}}}
+% disponen
+\subsubsection{DATOS DISPONIBLES}
+\begin{longtblr}{
+        colspec={X},
+        row{2} = {bg=SuCielo},
+        row{4} = {bg=gray!25},
+    }
+    DATOS DISPONIBLES \\
+    ACELERÓGRAFO \MakeUppercase{\directlua{tex.print(f.variables.descripcion.terreno.ubicacion)}} \\
+    \adjincludegraphics[width=\linewidth]{graficas/terreno/disponibilidad} \\
+    OBSERVACIONES \\
+    \begin{itemize}
+        \item De acuerdo al escaneo de información de datos en el período descargado [\directlua{tex.print(f.variables.fecha.muestra(f.variables.disponibilidad.terreno.inicio))} al \directlua{tex.print(f.variables.fecha.muestra(f.variables.disponibilidad.terreno.final))}] disponemos del \qty{\directlua{tex.print(f.variables.disponibilidad.terreno.dispone)}}{\percent}.
+    \end{itemize}
+\end{longtblr}
+% <<<<<<<<<<<<
+% fisicamente
+\subsubsection{APRECIACIÓN FÍSICA}
+\begin{tblr}{
+        colspec={XX},
+        row{2} = {bg=SuCielo},
+        row{3,Y} = {bg=gray!25},
+        row{4,5} = {halign=c}
+    }
+    \SetCell[c=2]{l} APRECIACIÓN FÍSICA \\
+    \SetCell[c=2]{l} ACELERÓGRAFO \MakeUppercase{\directlua{tex.print(f.variables.descripcion.terreno.ubicacion)}} \\
+    \SetCell[c=2]{l} EXTERIOR DEL ACELERÓGRAFO \\
+    \adjincludegraphics[width=\linewidth, height=7.5cm, angle=0]{fotos/terreno/acelerografo (1)} &
+    \adjincludegraphics[width=\linewidth, height=7.5cm, angle=0]{fotos/terreno/acelerografo (2)} \\
+    \adjincludegraphics[width=\linewidth, height=7.5cm, angle=0]{fotos/terreno/acelerografo (3)} &
+    \adjincludegraphics[width=\linewidth, height=7.5cm, angle=0]{fotos/terreno/acelerografo (4)} \\
+    \SetCell[c=2]{l} OBSERVACIONES \\
+    \SetCell[c=2]{l, 17.5cm} \begin{itemize}
+        \item El acelerógrafo se encontró en buenas condiciones, con todos sus periféricos operando con normalidad: sistema de energía, receptor GNSS y tarjeta de red.
+        \item El acelerógrafo se encuentra correctamente anclado a la base de concreto y nivelado respecto al plano horizontal.
+    \end{itemize}
+\end{tblr}
+\newpage
+\begin{tblr}{
+        colspec={XX},
+        row{2} = {bg=SuCielo},
+        row{3,Y} = {bg=gray!25},
+        row{4,5} = {halign=c}
+    }
+    \SetCell[c=2]{l} APRECIACIÓN FÍSICA \\
+    \SetCell[c=2]{l} ACELERÓGRAFO \MakeUppercase{\directlua{tex.print(f.variables.descripcion.terreno.ubicacion)}} \\
+    \SetCell[c=2]{l} ELEMENTOS DE LA ESTACIÓN \\
+    \adjincludegraphics[width=\linewidth, height=7.5cm, angle=0]{fotos/terreno/estacion (1)} &
+    \adjincludegraphics[width=\linewidth, height=7.5cm, angle=0]{fotos/terreno/estacion (2)} \\
+    \adjincludegraphics[width=\linewidth, height=7.5cm, angle=0]{fotos/terreno/estacion (3)} &
+    \adjincludegraphics[width=\linewidth, height=7.5cm, angle=0]{fotos/terreno/estacion (4)} \\
+    \SetCell[c=2]{l} OBSERVACIONES \\
+    \SetCell[c=2]{l, 17.5cm} \begin{itemize}
+        \item El exterior del ambiente se encuentra en buenas condiciones físicas también las obras civiles dentro del ambiente: base de concreto y canalizado conduit.
+        \item Los componentes del sistema o estación sísmica se encuentran en buen estado físico, es decir, cajas de paso, tablero de distribución y componentes internos.
+    \end{itemize}
+\end{tblr}
+% <<<<<<<<<<<<<<<<<
+% energia
+\subsubsection{COMPONENTES DE ENERGIZACIÓN}
+\begin{tblr}{
+        colspec = {XX},
+        row{2} = {bg=SuCielo},
+        row{3,Y} = {bg=gray!25},
+        row{4,5} = {halign=c}
+    }
+    \SetCell[c=2]{l} COMPONENTES DE ENERGIZACIÓN \\
+    \SetCell[c=2]{l} ESTACIÓN \MakeUppercase{\directlua{tex.print(f.variables.descripcion.terreno.ubicacion)}} \\
+    \SetCell[c=2]{l} MEDICIÓN DE PARÁMETROS ELÉCTRICOS EN EL TABLERO DE DISTRIBUCIÓN \\
+    \adjincludegraphics[width=\linewidth, height=7.5cm, angle=0]{fotos/terreno/energizacion1} &
+    \adjincludegraphics[width=\linewidth, height=7.5cm, angle=0]{fotos/terreno/energizacion2} \\
+    \adjincludegraphics[width=\linewidth, height=7.5cm, angle=0]{fotos/terreno/energizacion3} &
+    \adjincludegraphics[width=\linewidth, height=7.5cm, angle=0]{fotos/terreno/energizacion4} \\
+    \SetCell[c=2]{l} OBSERVACIONES \\
+    \SetCell[c=2]{l, 17.5cm} \begin{itemize}
+        \item Medición de parámetros eléctricos en el sistema de suministro eléctrico de respaldo: entrada y salida de la fuente conmutada, así mismo, la entrada y salida del controlador de carga.
+    \end{itemize}
+\end{tblr}
+\newpage
+\begin{tblr}{
+        colspec = {XX},
+        row{2} = {bg=SuCielo},
+        row{3,Y} = {bg=gray!25},
+    }
+    \SetCell[c=2]{l} COMPONENTES DE ENERGIZACIÓN \\
+    \SetCell[c=2]{l} ESTACIÓN \MakeUppercase{\directlua{tex.print(f.variables.descripcion.terreno.ubicacion)}} \\
+    \SetCell[c=2]{l} MEDICIÓN DE PARÁMETROS ELÉCTRICOS EN EL TABLERO DE DISTRIBUCIÓN \\
+    \adjincludegraphics[width=\linewidth, height=7.5cm, angle=0]{fotos/terreno/energizacion5} &
+    \adjincludegraphics[width=\linewidth, height=7.5cm, angle=0]{fotos/terreno/energizacion6} \\
+    \SetCell[c=2]{l} OBSERVACIONES \\
+    \SetCell[c=2]{l, 17.5cm} \begin{itemize}
+        \item Prueba de descarga: se desconecta la tensión de entrada 220 VAC por un período prudente para verificar que el banco de baterías sostenga la carga con un valor superior al nominal.
+        \item Se realiza la interpretación basado en el tiempo transcurrido con la tensión registrada en el momento, así podemos identificar el estado de salud actual de las baterías.
+    \end{itemize}
+\end{tblr}
+% <<<<<<<<<<<<<<<<
+% señales
+\subsubsection{SEÑALES DEL SENSOR}
+% Nivelacion
+\begin{tblr}{
+        colspec={X},
+        row{2} = {bg=SuCielo},
+        row{3,Y} = {bg=gray!25},
+    } % 1
+    SEÑALES DEL SENSOR \\
+    ACELERÓGRAFO \MakeUppercase{\directlua{tex.print(f.variables.descripcion.terreno.ubicacion)}} \\
+    NIVELACIÓN MECÁNICA EN EL HORIZONTAL \\
+    \SetCell{c} \adjincludegraphics[height=7.5cm]{fotos/terreno/nivelacion (1)} \\
+    \adjincludegraphics[width=\linewidth, height=7.5cm]{fotos/terreno/nivelacion (2)} \\
+    OBSERVACIONES \\
+    \begin{itemize}
+        \item Se niveló la horizontal del acelerógrafo mediante el perno de anclaje y la burbuja de nivelación. Se verificó que el sensor de aceleración se encuentra en la horizontal, con una inclinación menor a 0.5 grados.
+    \end{itemize}
+\end{tblr}
+% 
+\newpage
+% Offset
+\begin{tblr}{
+        colspec={X},
+        row{2} = {bg=SuCielo},
+        row{3,Y} = {bg=gray!25},
+    } % 2
+    SEÑALES DEL SENSOR \\
+    ACELERÓGRAFO \MakeUppercase{\directlua{tex.print(f.variables.descripcion.terreno.ubicacion)}} \\
+    NIVEL DE OFFSET DE CADA CANAL ANTES Y DESPUÉS DEL MANTENIMIENTO \\
+    \adjincludegraphics[width=\linewidth, height=7.5cm]{pantallazos/terreno/offset1} \\
+    \adjincludegraphics[width=\linewidth, height=7.5cm]{pantallazos/terreno/offset2} \\
+    OBSERVACIONES \\
+    \begin{itemize}
+        \item Superior: Offset incial
+        \item Inferior: Offset final
+        \item Se centró la masa del sensor de aceleración en los tres canales.
+    \end{itemize}
+\end{tblr}
+% 
+\newpage
+% Estimulo
+\begin{tblr}{
+        colspec={X},
+        row{2} = {bg=SuCielo},
+        row{3,Y} = {bg=gray!25},
+    } % 3
+    SEÑALES DEL SENSOR \\
+    ACELERÓGRAFO \MakeUppercase{\directlua{tex.print(f.variables.descripcion.terreno.ubicacion)}} \\
+    ESTIMULACIÓN CON GOLPES CERCA DE LA BASE DE CONCRETO \\
+    \adjincludegraphics[width=\linewidth]{pantallazos/terreno/estimulo1} \\
+    OBSERVACIONES \\
+    \begin{itemize}
+        \item Se estimuló el sensor con pequeños golpes cerca de la base de concreto, y se observó que el sensor responde correctamente a la excitación. Se valida el funcionamiento del sensor de aceleración.
+    \end{itemize}
+\end{tblr}
+% 
+\newpage
+% Cuentas
+\begin{tblr}{
+        colspec={X},
+        row{2} = {bg=SuCielo},
+        row{3,Y} = {bg=gray!25},
+    } % 4
+    SEÑALES DEL SENSOR \\
+    ACELERÓGRAFO \MakeUppercase{\directlua{tex.print(f.variables.descripcion.terreno.ubicacion)}} \\
+    CALIBRACIÓN DEL ACELERÓGRAFO - INYECCIÓN DE LA SEÑAL DE CALIBRACIÓN [OUTPUT - Cuentas] \\
+    \adjincludegraphics[width=\linewidth, height=7.5cm]{pantallazos/terreno/calibracion1} \\
+    \adjincludegraphics[width=\linewidth, height=7.5cm]{graficas/terreno/cuentas} \\
+    OBSERVACIONES \\
+    \begin{itemize}
+        \item Superior: Señal de calibración inyectada vía software desde el acelerógrafo (forma de onda: \directlua{tex.print(f.variables.sensor.onda)} de Amplitud 1VDC y Frecuencia 0.25Hz)
+        \item Inferior: Señal censada y registrada por el acelerógrafo. Se valida la calibración reconstruyendo la señal registrada en términos de cuentas.
+    \end{itemize}
+\end{tblr}
+% 
+\newpage
+% Aceleracion
+\begin{tblr}{
+        colspec={X},
+        row{2} = {bg=SuCielo},
+        row{3,Y} = {bg=gray!25},
+    } % 5
+    SEÑALES DEL SENSOR \\
+    ACELERÓGRAFO \MakeUppercase{\directlua{tex.print(f.variables.descripcion.terreno.ubicacion)}} \\
+    CALIBRACIÓN DEL ACELERÓGRAFO - INYECCIÓN DE LA SEÑAL DE CALIBRACIÓN [OUTPUT - \unit{\centi\meter\per\square\second}] \\
+    \adjincludegraphics[width=\linewidth, height=7.5cm]{pantallazos/terreno/calibracion1} \\
+    \adjincludegraphics[width=\linewidth, height=7.5cm]{graficas/terreno/aceleracion} \\
+    OBSERVACIONES \\
+    \begin{itemize}
+        \item Superior: Señal de calibración inyectada vía software desde el acelerógrafo (forma de onda: \directlua{tex.print(f.variables.sensor.onda)} de Amplitud 1VDC y Frecuencia 0.25Hz)
+        \item Inferior: Señal censada y registrada por el acelerógrafo. Se valida la calibración reconstruyendo la señal registrada en términos de aceleración [\unit{\centi\meter\per\square\second}]
+    \end{itemize}
+\end{tblr}
+% 
+\newpage
+% Espectrograma
+\begin{tblr}{
+        colspec={X},
+        row{2} = {bg=SuCielo},
+        row{3,Y} = {bg=gray!25},
+    } % 6
+    SEÑALES DEL SENSOR \\
+    ACELERÓGRAFO \MakeUppercase{\directlua{tex.print(f.variables.descripcion.terreno.ubicacion)}} \\
+    CALIBRACIÓN DEL ACELERÓGRAFO - INYECCIÓN DE LA SEÑAL DE CALIBRACIÓN [ESPECTROGRAMA] \\
+    \adjincludegraphics[width=\linewidth]{graficas/terreno/espectrograma} \\
+    OBSERVACIONES \\
+    \begin{itemize}
+        \item El espectrograma es un gráfico tridimensional en 2D que muestra cómo cambian las frecuencias de la señal a lo largo del tiempo.
+        \item El eje X representa el tiempo, el eje Y la frecuencia y el nivel de color o brillo indica la energía o amplitud de esa frecuencia.
+        \item Permite identificar exactamente que frecuencia está presente, la ocurrencia e intensidad; lo que facilita la detección de componentes sismológicos.
+    \end{itemize}
+\end{tblr}
+% 
+% <<<<<<<<<<<<<<
+% final
+\subsubsection{SITUACIÓN FINAL}
+\begin{tblr}{
+    colspec={X},
+    row{2} = {bg=SuCielo},
+    row{Y} = {bg=gray!25},
+}
+    SITUACIÓN FINAL \\
+    ACELERÓGRAFO \MakeUppercase{\directlua{tex.print(f.variables.descripcion.terreno.ubicacion)}} \\
+    \adjincludegraphics[width=\linewidth]{pantallazos/terreno/final1.png} \\
+    OBSERVACIONES \\
+    \begin{itemize}
+        \item Vista general del equipo ubicado en el \directlua{tex.print(f.variables.descripcion.terreno.ubicacion)} al culminar el mantenimiento.
+        \item Pestaña de resumen en la interfaz gráfica de Usuario - Web GUI.
+    \end{itemize}
+\end{tblr}
+% <<<<<<<<<<<<<
+% --------------
+\subsection{ESTACIÓN ACELEROMÉTRICA \MakeUppercase{\directlua{tex.print(f.variables.descripcion.aisladores.ubicacion)}}}
+% disponen
+\subsubsection{DATOS DISPONIBLES}
+\begin{longtblr}{
+        colspec={X},
+        row{2} = {bg=SuCielo},
+        row{4} = {bg=gray!25},
+    }
+    DATOS DISPONIBLES \\
+    ACELERÓGRAFO \MakeUppercase{\directlua{tex.print(f.variables.descripcion.aisladores.ubicacion)}} \\
+    \adjincludegraphics[width=\linewidth]{graficas/aisladores/disponibilidad} \\
+    OBSERVACIONES \\
+    \begin{itemize}
+        \item De acuerdo al escaneo de información de datos en el período descargado [\directlua{tex.print(f.variables.fecha.muestra(f.variables.disponibilidad.aisladores.inicio))} al \directlua{tex.print(f.variables.fecha.muestra(f.variables.disponibilidad.aisladores.final))}] disponemos del \qty{\directlua{tex.print(f.variables.disponibilidad.aisladores.dispone)}}{\percent}.
+    \end{itemize}
+\end{longtblr}
+% <<<<<<<<<<<<
+% fisicamente
+\subsubsection{APRECIACIÓN FÍSICA}
+\begin{tblr}{
+        colspec={XX},
+        row{2} = {bg=SuCielo},
+        row{3,Y} = {bg=gray!25},
+        row{4,5} = {halign=c}
+    }
+    \SetCell[c=2]{l} APRECIACIÓN FÍSICA \\
+    \SetCell[c=2]{l} ACELERÓGRAFO \MakeUppercase{\directlua{tex.print(f.variables.descripcion.aisladores.ubicacion)}} \\
+    \SetCell[c=2]{l} EXTERIOR DEL ACELERÓGRAFO \\
+    \adjincludegraphics[width=\linewidth, height=7.5cm, angle=0]{fotos/aisladores/acelerografo (1)} &
+    \adjincludegraphics[width=\linewidth, height=7.5cm, angle=0]{fotos/aisladores/acelerografo (2)} \\
+    \adjincludegraphics[width=\linewidth, height=7.5cm, angle=0]{fotos/aisladores/acelerografo (3)} &
+    \adjincludegraphics[width=\linewidth, height=7.5cm, angle=0]{fotos/aisladores/acelerografo (4)} \\
+    \SetCell[c=2]{l} OBSERVACIONES \\
+    \SetCell[c=2]{l, 17.5cm} \begin{itemize}
+        \item El acelerógrafo se encontró en buenas condiciones, con todos sus periféricos operando con normalidad: sistema de energía, receptor GNSS y tarjeta de red.
+        \item El acelerógrafo se encuentra correctamente anclado a la base de concreto y nivelado respecto al plano horizontal.
+    \end{itemize}
+\end{tblr}
+\newpage
+\begin{tblr}{
+        colspec={XX},
+        row{2} = {bg=SuCielo},
+        row{3,Y} = {bg=gray!25},
+        row{4,5} = {halign=c}
+    }
+    \SetCell[c=2]{l} APRECIACIÓN FÍSICA \\
+    \SetCell[c=2]{l} ACELERÓGRAFO \MakeUppercase{\directlua{tex.print(f.variables.descripcion.aisladores.ubicacion)}} \\
+    \SetCell[c=2]{l} ELEMENTOS DE LA ESTACIÓN \\
+    \adjincludegraphics[width=\linewidth, height=7.5cm, angle=0]{fotos/aisladores/estacion (1)} &
+    \adjincludegraphics[width=\linewidth, height=7.5cm, angle=0]{fotos/aisladores/estacion (2)} \\
+    \adjincludegraphics[width=\linewidth, height=7.5cm, angle=0]{fotos/aisladores/estacion (3)} &
+    \adjincludegraphics[width=\linewidth, height=7.5cm, angle=0]{fotos/aisladores/estacion (4)} \\
+    \SetCell[c=2]{l} OBSERVACIONES \\
+    \SetCell[c=2]{l, 17.5cm} \begin{itemize}
+        \item El exterior del ambiente se encuentra en buenas condiciones físicas también las obras civiles dentro del ambiente: base de concreto y canalizado conduit.
+        \item Los componentes del sistema o estación sísmica se encuentran en buen estado físico, es decir, cajas de paso, tablero de distribución y componentes internos.
+    \end{itemize}
+\end{tblr}
+% <<<<<<<<<<<<<<<<<
+% energia
+\subsubsection{COMPONENTES DE ENERGIZACIÓN}
+\begin{tblr}{
+        colspec = {XX},
+        row{2} = {bg=SuCielo},
+        row{3,Y} = {bg=gray!25},
+        row{4,5} = {halign=c}
+    }
+    \SetCell[c=2]{l} COMPONENTES DE ENERGIZACIÓN \\
+    \SetCell[c=2]{l} ESTACIÓN \MakeUppercase{\directlua{tex.print(f.variables.descripcion.aisladores.ubicacion)}} \\
+    \SetCell[c=2]{l} MEDICIÓN DE PARÁMETROS ELÉCTRICOS EN EL TABLERO DE DISTRIBUCIÓN \\
+    \adjincludegraphics[width=\linewidth, height=7.5cm, angle=0]{fotos/aisladores/energizacion1} &
+    \adjincludegraphics[width=\linewidth, height=7.5cm, angle=0]{fotos/aisladores/energizacion2} \\
+    \adjincludegraphics[width=\linewidth, height=7.5cm, angle=0]{fotos/aisladores/energizacion3} &
+    \adjincludegraphics[width=\linewidth, height=7.5cm, angle=0]{fotos/aisladores/energizacion4} \\
+    \SetCell[c=2]{l} OBSERVACIONES \\
+    \SetCell[c=2]{l, 17.5cm} \begin{itemize}
+        \item Medición de parámetros eléctricos en el sistema de suministro eléctrico de respaldo: entrada y salida de la fuente conmutada, así mismo, la entrada y salida del controlador de carga.
+    \end{itemize}
+\end{tblr}
+\newpage
+\begin{tblr}{
+        colspec = {XX},
+        row{2} = {bg=SuCielo},
+        row{3,Y} = {bg=gray!25},
+    }
+    \SetCell[c=2]{l} COMPONENTES DE ENERGIZACIÓN \\
+    \SetCell[c=2]{l} ESTACIÓN \MakeUppercase{\directlua{tex.print(f.variables.descripcion.aisladores.ubicacion)}} \\
+    \SetCell[c=2]{l} MEDICIÓN DE PARÁMETROS ELÉCTRICOS EN EL TABLERO DE DISTRIBUCIÓN \\
+    \adjincludegraphics[width=\linewidth, height=7.5cm, angle=0]{fotos/aisladores/energizacion5} &
+    \adjincludegraphics[width=\linewidth, height=7.5cm, angle=0]{fotos/aisladores/energizacion6} \\
+    \SetCell[c=2]{l} OBSERVACIONES \\
+    \SetCell[c=2]{l, 17.5cm} \begin{itemize}
+        \item Prueba de descarga: se desconecta la tensión de entrada 220 VAC por un período prudente para verificar que el banco de baterías sostenga la carga con un valor superior al nominal.
+        \item Se realiza la interpretación basado en el tiempo transcurrido con la tensión registrada en el momento, así podemos identificar el estado de salud actual de las baterías.
+    \end{itemize}
+\end{tblr}
+% <<<<<<<<<<<<<<<<
+% señales
+\subsubsection{SEÑALES DEL SENSOR}
+% Nivelacion
+\begin{tblr}{
+        colspec={X},
+        row{2} = {bg=SuCielo},
+        row{3,Y} = {bg=gray!25},
+    } % 1
+    SEÑALES DEL SENSOR \\
+    ACELERÓGRAFO \MakeUppercase{\directlua{tex.print(f.variables.descripcion.aisladores.ubicacion)}} \\
+    NIVELACIÓN MECÁNICA EN EL HORIZONTAL \\
+    \SetCell{c} \adjincludegraphics[height=7.5cm]{fotos/aisladores/nivelacion (1)} \\
+    \adjincludegraphics[width=\linewidth, height=7.5cm]{fotos/aisladores/nivelacion (2)} \\
+    OBSERVACIONES \\
+    \begin{itemize}
+        \item Se niveló la horizontal del acelerógrafo mediante el perno de anclaje y la burbuja de nivelación. Se verificó que el sensor de aceleración se encuentra en la horizontal, con una inclinación menor a 0.5 grados.
+    \end{itemize}
+\end{tblr}
+% 
+\newpage
+% Offset
+\begin{tblr}{
+        colspec={X},
+        row{2} = {bg=SuCielo},
+        row{3,Y} = {bg=gray!25},
+    } % 2
+    SEÑALES DEL SENSOR \\
+    ACELERÓGRAFO \MakeUppercase{\directlua{tex.print(f.variables.descripcion.aisladores.ubicacion)}} \\
+    NIVEL DE OFFSET DE CADA CANAL ANTES Y DESPUÉS DEL MANTENIMIENTO \\
+    \adjincludegraphics[width=\linewidth, height=7.5cm]{pantallazos/aisladores/offset1} \\
+    \adjincludegraphics[width=\linewidth, height=7.5cm]{pantallazos/aisladores/offset2} \\
+    OBSERVACIONES \\
+    \begin{itemize}
+        \item Superior: Offset incial
+        \item Inferior: Offset final
+        \item Se centró la masa del sensor de aceleración en los tres canales.
+    \end{itemize}
+\end{tblr}
+% 
+\newpage
+% Estimulo
+\begin{tblr}{
+        colspec={X},
+        row{2} = {bg=SuCielo},
+        row{3,Y} = {bg=gray!25},
+    } % 3
+    SEÑALES DEL SENSOR \\
+    ACELERÓGRAFO \MakeUppercase{\directlua{tex.print(f.variables.descripcion.aisladores.ubicacion)}} \\
+    ESTIMULACIÓN CON GOLPES CERCA DE LA BASE DE CONCRETO \\
+    \adjincludegraphics[width=\linewidth]{pantallazos/aisladores/estimulo1} \\
+    OBSERVACIONES \\
+    \begin{itemize}
+        \item Se estimuló el sensor con pequeños golpes cerca de la base de concreto, y se observó que el sensor responde correctamente a la excitación. Se valida el funcionamiento del sensor de aceleración.
+    \end{itemize}
+\end{tblr}
+% 
+\newpage
+% Cuentas
+\begin{tblr}{
+        colspec={X},
+        row{2} = {bg=SuCielo},
+        row{3,Y} = {bg=gray!25},
+    } % 4
+    SEÑALES DEL SENSOR \\
+    ACELERÓGRAFO \MakeUppercase{\directlua{tex.print(f.variables.descripcion.aisladores.ubicacion)}} \\
+    CALIBRACIÓN DEL ACELERÓGRAFO - INYECCIÓN DE LA SEÑAL DE CALIBRACIÓN [OUTPUT - Cuentas] \\
+    \adjincludegraphics[width=\linewidth, height=7.5cm]{pantallazos/aisladores/calibracion1} \\
+    \adjincludegraphics[width=\linewidth, height=7.5cm]{graficas/aisladores/cuentas} \\
+    OBSERVACIONES \\
+    \begin{itemize}
+        \item Superior: Señal de calibración inyectada vía software desde el acelerógrafo (forma de onda: \directlua{tex.print(f.variables.sensor.onda)} de Amplitud 1VDC y Frecuencia 0.25Hz)
+        \item Inferior: Señal censada y registrada por el acelerógrafo. Se valida la calibración reconstruyendo la señal registrada en términos de cuentas.
+    \end{itemize}
+\end{tblr}
+% 
+\newpage
+% Aceleracion
+\begin{tblr}{
+        colspec={X},
+        row{2} = {bg=SuCielo},
+        row{3,Y} = {bg=gray!25},
+    } % 5
+    SEÑALES DEL SENSOR \\
+    ACELERÓGRAFO \MakeUppercase{\directlua{tex.print(f.variables.descripcion.aisladores.ubicacion)}} \\
+    CALIBRACIÓN DEL ACELERÓGRAFO - INYECCIÓN DE LA SEÑAL DE CALIBRACIÓN [OUTPUT - \unit{\centi\meter\per\square\second}] \\
+    \adjincludegraphics[width=\linewidth, height=7.5cm]{pantallazos/aisladores/calibracion1} \\
+    \adjincludegraphics[width=\linewidth, height=7.5cm]{graficas/aisladores/aceleracion} \\
+    OBSERVACIONES \\
+    \begin{itemize}
+        \item Superior: Señal de calibración inyectada vía software desde el acelerógrafo (forma de onda: \directlua{tex.print(f.variables.sensor.onda)} de Amplitud 1VDC y Frecuencia 0.25Hz)
+        \item Inferior: Señal censada y registrada por el acelerógrafo. Se valida la calibración reconstruyendo la señal registrada en términos de aceleración [\unit{\centi\meter\per\square\second}]
+    \end{itemize}
+\end{tblr}
+% 
+\newpage
+% Espectrograma
+\begin{tblr}{
+        colspec={X},
+        row{2} = {bg=SuCielo},
+        row{3,Y} = {bg=gray!25},
+    } % 6
+    SEÑALES DEL SENSOR \\
+    ACELERÓGRAFO \MakeUppercase{\directlua{tex.print(f.variables.descripcion.aisladores.ubicacion)}} \\
+    CALIBRACIÓN DEL ACELERÓGRAFO - INYECCIÓN DE LA SEÑAL DE CALIBRACIÓN [ESPECTROGRAMA] \\
+    \adjincludegraphics[width=\linewidth]{graficas/aisladores/espectrograma} \\
+    OBSERVACIONES \\
+    \begin{itemize}
+        \item El espectrograma es un gráfico tridimensional en 2D que muestra cómo cambian las frecuencias de la señal a lo largo del tiempo.
+        \item El eje X representa el tiempo, el eje Y la frecuencia y el nivel de color o brillo indica la energía o amplitud de esa frecuencia.
+        \item Permite identificar exactamente que frecuencia está presente, la ocurrencia e intensidad; lo que facilita la detección de componentes sismológicos.
+    \end{itemize}
+\end{tblr}
+% 
+% <<<<<<<<<<<<<<
+% final
+\subsubsection{SITUACIÓN FINAL}
+\begin{tblr}{
+    colspec={X},
+    row{2} = {bg=SuCielo},
+    row{Y} = {bg=gray!25},
+}
+    SITUACIÓN FINAL \\
+    ACELERÓGRAFO \MakeUppercase{\directlua{tex.print(f.variables.descripcion.aisladores.ubicacion)}} \\
+    \adjincludegraphics[width=\linewidth]{pantallazos/aisladores/final1.png} \\
+    OBSERVACIONES \\
+    \begin{itemize}
+        \item Vista general del equipo ubicado en el \directlua{tex.print(f.variables.descripcion.aisladores.ubicacion)} al culminar el mantenimiento.
+        \item Pestaña de resumen en la interfaz gráfica de Usuario - Web GUI.
+    \end{itemize}
+\end{tblr}
+% <<<<<<<<<<<<<
+% --------------
+\subsection{ESTACIÓN ACELEROMÉTRICA \MakeUppercase{\directlua{tex.print(f.variables.descripcion.azotea.ubicacion)}}}
+% disponen
+\subsubsection{DATOS DISPONIBLES}
+\begin{longtblr}{
+        colspec={X},
+        row{2} = {bg=SuCielo},
+        row{4} = {bg=gray!25},
+    }
+    DATOS DISPONIBLES \\
+    ACELERÓGRAFO \MakeUppercase{\directlua{tex.print(f.variables.descripcion.azotea.ubicacion)}} \\
+    \adjincludegraphics[width=\linewidth]{graficas/azotea/disponibilidad} \\
+    OBSERVACIONES \\
+    \begin{itemize}
+        \item De acuerdo al escaneo de información de datos en el período descargado [\directlua{tex.print(f.variables.fecha.muestra(f.variables.disponibilidad.azotea.inicio))} al \directlua{tex.print(f.variables.fecha.muestra(f.variables.disponibilidad.azotea.final))}] disponemos del \qty{\directlua{tex.print(f.variables.disponibilidad.azotea.dispone)}}{\percent}.
+    \end{itemize}
+\end{longtblr}
+% <<<<<<<<<<<<
+% fisicamente
+\subsubsection{APRECIACIÓN FÍSICA}
+\begin{tblr}{
+        colspec={XX},
+        row{2} = {bg=SuCielo},
+        row{3,Y} = {bg=gray!25},
+        row{4,5} = {halign=c}
+    }
+    \SetCell[c=2]{l} APRECIACIÓN FÍSICA \\
+    \SetCell[c=2]{l} ACELERÓGRAFO \MakeUppercase{\directlua{tex.print(f.variables.descripcion.azotea.ubicacion)}} \\
+    \SetCell[c=2]{l} EXTERIOR DEL ACELERÓGRAFO \\
+    \adjincludegraphics[width=\linewidth, height=7.5cm, angle=0]{fotos/azotea/acelerografo (1)} &
+    \adjincludegraphics[width=\linewidth, height=7.5cm, angle=0]{fotos/azotea/acelerografo (2)} \\
+    \adjincludegraphics[width=\linewidth, height=7.5cm, angle=0]{fotos/azotea/acelerografo (3)} &
+    \adjincludegraphics[width=\linewidth, height=7.5cm, angle=0]{fotos/azotea/acelerografo (4)} \\
+    \SetCell[c=2]{l} OBSERVACIONES \\
+    \SetCell[c=2]{l, 17.5cm} \begin{itemize}
+        \item El acelerógrafo se encontró en buenas condiciones, con todos sus periféricos operando con normalidad: sistema de energía, receptor GNSS y tarjeta de red.
+        \item El acelerógrafo se encuentra correctamente anclado a la base de concreto y nivelado respecto al plano horizontal.
+    \end{itemize}
+\end{tblr}
+\newpage
+\begin{tblr}{
+        colspec={XX},
+        row{2} = {bg=SuCielo},
+        row{3,Y} = {bg=gray!25},
+        row{4,5} = {halign=c,valign=m}
+    }
+    \SetCell[c=2]{l} APRECIACIÓN FÍSICA \\
+    \SetCell[c=2]{l} ACELERÓGRAFO \MakeUppercase{\directlua{tex.print(f.variables.descripcion.azotea.ubicacion)}} \\
+    \SetCell[c=2]{l} ELEMENTOS DE LA ESTACIÓN \\
+    \adjincludegraphics[width=\linewidth, valign=m]{fotos/azotea/estacion (1)} &
+    \adjincludegraphics[height=\linewidth, width=7.5cm, angle=-90, valign=m]{fotos/azotea/estacion (2)} \\
+    \adjincludegraphics[height=\linewidth, width=7.5cm, angle=-90]{fotos/azotea/estacion (3)} &
+    \adjincludegraphics[height=\linewidth, width=7.5cm, angle=-90]{fotos/azotea/estacion (4)} \\
+    \SetCell[c=2]{l} OBSERVACIONES \\
+    \SetCell[c=2]{l, 17.5cm} \begin{itemize}
+        \item El exterior del ambiente se encuentra en buenas condiciones físicas también las obras civiles dentro del ambiente: base de concreto y canalizado conduit.
+        \item Los componentes del sistema o estación sísmica se encuentran en buen estado físico, es decir, cajas de paso, tablero de distribución y componentes internos.
+    \end{itemize}
+\end{tblr}
+% <<<<<<<<<<<<<<<<<
+% energia
+\subsubsection{COMPONENTES DE ENERGIZACIÓN}
+\begin{tblr}{
+        colspec = {XX},
+        row{2} = {bg=SuCielo},
+        row{3,Y} = {bg=gray!25},
+        row{4,5} = {halign=c}
+    }
+    \SetCell[c=2]{l} COMPONENTES DE ENERGIZACIÓN \\
+    \SetCell[c=2]{l} ESTACIÓN \MakeUppercase{\directlua{tex.print(f.variables.descripcion.azotea.ubicacion)}} \\
+    \SetCell[c=2]{l} MEDICIÓN DE PARÁMETROS ELÉCTRICOS EN EL TABLERO DE DISTRIBUCIÓN \\
+    \adjincludegraphics[width=\linewidth, height=7.5cm, angle=0]{fotos/azotea/energizacion1} &
+    \adjincludegraphics[width=\linewidth, height=7.5cm, angle=0]{fotos/azotea/energizacion2} \\
+    \adjincludegraphics[width=\linewidth, height=7.5cm, angle=0]{fotos/azotea/energizacion3} &
+    \adjincludegraphics[width=\linewidth, height=7.5cm, angle=0]{fotos/azotea/energizacion4} \\
+    \SetCell[c=2]{l} OBSERVACIONES \\
+    \SetCell[c=2]{l, 17.5cm} \begin{itemize}
+        \item Medición de parámetros eléctricos en el sistema de suministro eléctrico de respaldo: entrada y salida de la fuente conmutada, así mismo, la entrada y salida del controlador de carga.
+    \end{itemize}
+\end{tblr}
+\newpage
+\begin{tblr}{
+        colspec = {XX},
+        row{2} = {bg=SuCielo},
+        row{3,Y} = {bg=gray!25},
+    }
+    \SetCell[c=2]{l} COMPONENTES DE ENERGIZACIÓN \\
+    \SetCell[c=2]{l} ESTACIÓN \MakeUppercase{\directlua{tex.print(f.variables.descripcion.azotea.ubicacion)}} \\
+    \SetCell[c=2]{l} MEDICIÓN DE PARÁMETROS ELÉCTRICOS EN EL TABLERO DE DISTRIBUCIÓN \\
+    \adjincludegraphics[width=\linewidth, height=7.5cm, angle=0]{fotos/azotea/energizacion5} &
+    \adjincludegraphics[width=\linewidth, height=7.5cm, angle=0]{fotos/azotea/energizacion6} \\
+    \SetCell[c=2]{l} OBSERVACIONES \\
+    \SetCell[c=2]{l, 17.5cm} \begin{itemize}
+        \item Prueba de descarga: se desconecta la tensión de entrada 220 VAC por un período prudente para verificar que el banco de baterías sostenga la carga con un valor superior al nominal.
+        \item Se realiza la interpretación basado en el tiempo transcurrido con la tensión registrada en el momento, así podemos identificar el estado de salud actual de las baterías.
+    \end{itemize}
+\end{tblr}
+% <<<<<<<<<<<<<<<<
+% señales
+\subsubsection{SEÑALES DEL SENSOR}
+% Nivelacion
+\begin{tblr}{
+        colspec={X},
+        row{2} = {bg=SuCielo},
+        row{3,Y} = {bg=gray!25},
+    } % 1
+    SEÑALES DEL SENSOR \\
+    ACELERÓGRAFO \MakeUppercase{\directlua{tex.print(f.variables.descripcion.azotea.ubicacion)}} \\
+    NIVELACIÓN MECÁNICA EN EL HORIZONTAL \\
+    \SetCell{c} \adjincludegraphics[height=7.5cm]{fotos/azotea/nivelacion (2)} \\
+    \adjincludegraphics[width=\linewidth, height=7.5cm]{fotos/azotea/nivelacion (1)} \\
+    OBSERVACIONES \\
+    \begin{itemize}
+        \item Se niveló la horizontal del acelerógrafo mediante el perno de anclaje y la burbuja de nivelación. Se verificó que el sensor de aceleración se encuentra en la horizontal, con una inclinación menor a 0.5 grados.
+    \end{itemize}
+\end{tblr}
+% 
+\newpage
+% Offset
+\begin{tblr}{
+        colspec={X},
+        row{2} = {bg=SuCielo},
+        row{3,Y} = {bg=gray!25},
+    } % 2
+    SEÑALES DEL SENSOR \\
+    ACELERÓGRAFO \MakeUppercase{\directlua{tex.print(f.variables.descripcion.azotea.ubicacion)}} \\
+    NIVEL DE OFFSET DE CADA CANAL ANTES Y DESPUÉS DEL MANTENIMIENTO \\
+    \adjincludegraphics[width=\linewidth, height=7.5cm]{pantallazos/azotea/offset1} \\
+    \adjincludegraphics[width=\linewidth, height=7.5cm]{pantallazos/azotea/offset2} \\
+    OBSERVACIONES \\
+    \begin{itemize}
+        \item Superior: Offset incial
+        \item Inferior: Offset final
+        \item Se centró la masa del sensor de aceleración en los tres canales.
+    \end{itemize}
+\end{tblr}
+% 
+\newpage
+% Estimulo
+\begin{tblr}{
+        colspec={X},
+        row{2} = {bg=SuCielo},
+        row{3,Y} = {bg=gray!25},
+    } % 3
+    SEÑALES DEL SENSOR \\
+    ACELERÓGRAFO \MakeUppercase{\directlua{tex.print(f.variables.descripcion.azotea.ubicacion)}} \\
+    ESTIMULACIÓN CON GOLPES CERCA DE LA BASE DE CONCRETO \\
+    \adjincludegraphics[width=\linewidth]{pantallazos/azotea/estimulo1} \\
+    OBSERVACIONES \\
+    \begin{itemize}
+        \item Se estimuló el sensor con pequeños golpes cerca de la base de concreto, y se observó que el sensor responde correctamente a la excitación. Se valida el funcionamiento del sensor de aceleración.
+    \end{itemize}
+\end{tblr}
+% 
+\newpage
+% Cuentas
+\begin{tblr}{
+        colspec={X},
+        row{2} = {bg=SuCielo},
+        row{3,Y} = {bg=gray!25},
+    } % 4
+    SEÑALES DEL SENSOR \\
+    ACELERÓGRAFO \MakeUppercase{\directlua{tex.print(f.variables.descripcion.azotea.ubicacion)}} \\
+    CALIBRACIÓN DEL ACELERÓGRAFO - INYECCIÓN DE LA SEÑAL DE CALIBRACIÓN [OUTPUT - Cuentas] \\
+    \adjincludegraphics[width=\linewidth, height=7.5cm]{pantallazos/azotea/calibracion1} \\
+    \adjincludegraphics[width=\linewidth, height=7.5cm]{graficas/azotea/cuentas} \\
+    OBSERVACIONES \\
+    \begin{itemize}
+        \item Superior: Señal de calibración inyectada vía software desde el acelerógrafo (forma de onda: \directlua{tex.print(f.variables.sensor.onda)} de Amplitud 1VDC y Frecuencia 0.25Hz)
+        \item Inferior: Señal censada y registrada por el acelerógrafo. Se valida la calibración reconstruyendo la señal registrada en términos de cuentas.
+    \end{itemize}
+\end{tblr}
+% 
+\newpage
+% Aceleracion
+\begin{tblr}{
+        colspec={X},
+        row{2} = {bg=SuCielo},
+        row{3,Y} = {bg=gray!25},
+    } % 5
+    SEÑALES DEL SENSOR \\
+    ACELERÓGRAFO \MakeUppercase{\directlua{tex.print(f.variables.descripcion.azotea.ubicacion)}} \\
+    CALIBRACIÓN DEL ACELERÓGRAFO - INYECCIÓN DE LA SEÑAL DE CALIBRACIÓN [OUTPUT - \unit{\centi\meter\per\square\second}] \\
+    \adjincludegraphics[width=\linewidth, height=7.5cm]{pantallazos/azotea/calibracion1} \\
+    \adjincludegraphics[width=\linewidth, height=7.5cm]{graficas/azotea/aceleracion} \\
+    OBSERVACIONES \\
+    \begin{itemize}
+        \item Superior: Señal de calibración inyectada vía software desde el acelerógrafo (forma de onda: \directlua{tex.print(f.variables.sensor.onda)} de Amplitud 1VDC y Frecuencia 0.25Hz)
+        \item Inferior: Señal censada y registrada por el acelerógrafo. Se valida la calibración reconstruyendo la señal registrada en términos de aceleración [\unit{\centi\meter\per\square\second}]
+    \end{itemize}
+\end{tblr}
+% 
+\newpage
+% Espectrograma
+\begin{tblr}{
+        colspec={X},
+        row{2} = {bg=SuCielo},
+        row{3,Y} = {bg=gray!25},
+    } % 6
+    SEÑALES DEL SENSOR \\
+    ACELERÓGRAFO \MakeUppercase{\directlua{tex.print(f.variables.descripcion.azotea.ubicacion)}} \\
+    CALIBRACIÓN DEL ACELERÓGRAFO - INYECCIÓN DE LA SEÑAL DE CALIBRACIÓN [ESPECTROGRAMA] \\
+    \adjincludegraphics[width=\linewidth]{graficas/azotea/espectrograma} \\
+    OBSERVACIONES \\
+    \begin{itemize}
+        \item El espectrograma es un gráfico tridimensional en 2D que muestra cómo cambian las frecuencias de la señal a lo largo del tiempo.
+        \item El eje X representa el tiempo, el eje Y la frecuencia y el nivel de color o brillo indica la energía o amplitud de esa frecuencia.
+        \item Permite identificar exactamente que frecuencia está presente, la ocurrencia e intensidad; lo que facilita la detección de componentes sismológicos.
+    \end{itemize}
+\end{tblr}
+% 
+% <<<<<<<<<<<<<<
+% final
+\subsubsection{SITUACIÓN FINAL}
+\begin{tblr}{
+    colspec={X},
+    row{2} = {bg=SuCielo},
+    row{Y} = {bg=gray!25},
+}
+    SITUACIÓN FINAL \\
+    ACELERÓGRAFO \MakeUppercase{\directlua{tex.print(f.variables.descripcion.azotea.ubicacion)}} \\
+    \adjincludegraphics[width=\linewidth]{pantallazos/azotea/final1.png} \\
+    OBSERVACIONES \\
+    \begin{itemize}
+        \item Vista general del equipo ubicado en el \directlua{tex.print(f.variables.descripcion.azotea.ubicacion)} al culminar el mantenimiento.
+        \item Pestaña de resumen en la interfaz gráfica de Usuario - Web GUI.
+    \end{itemize}
+\end{tblr}
+% <<<<<<<<<<<<<
+% -----------------

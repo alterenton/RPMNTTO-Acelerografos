@@ -1,0 +1,47 @@
+\subsection{ESTACIÓN ACELEROMÉTRICA \MakeUppercase{\directlua{tex.print(f.variables.descripcion.terreno.ubicacion)}}}
+\csvreader[
+head to column names,
+separator=semicolon
+]{ondas/terreno/pga.csv}{}{
+	\subsubsection*{Evento \Evento}
+	\begin{figure}[H]
+		\centering
+		\adjincludegraphics[height=10cm]{ondas/terreno/evento_\Evento_180min.pdf}
+	\end{figure}
+	\begin{figure}[H]
+		\centering
+		\adjincludegraphics[height=10cm]{ondas/terreno/evento_\Evento_10min.pdf}
+	\end{figure}
+}
+
+\subsection{ESTACIÓN ACELEROMÉTRICA \MakeUppercase{\directlua{tex.print(f.variables.descripcion.aisladores.ubicacion)}}}
+\csvreader[
+head to column names,
+separator=semicolon
+]{ondas/aisladores/pga.csv}{}{
+	\subsubsection*{Evento \Evento}
+	\begin{figure}[H]
+		\centering
+		\adjincludegraphics[height=10cm]{ondas/aisladores/evento_\Evento_180min.pdf}
+	\end{figure}
+	\begin{figure}[H]
+		\centering
+		\adjincludegraphics[height=10cm]{ondas/aisladores/evento_\Evento_10min.pdf}
+	\end{figure}
+}
+
+\subsection{ESTACIÓN ACELEROMÉTRICA \MakeUppercase{\directlua{tex.print(f.variables.descripcion.azotea.ubicacion)}}}
+\csvreader[
+head to column names,
+separator=semicolon
+]{ondas/azotea/pga.csv}{}{
+	\subsubsection*{Evento \Evento}
+	\begin{figure}[H]
+		\centering
+		\adjincludegraphics[height=10cm]{ondas/azotea/evento_\Evento_180min.pdf}
+	\end{figure}
+	\begin{figure}[H]
+		\centering
+		\adjincludegraphics[height=10cm]{ondas/azotea/evento_\Evento_10min.pdf}
+	\end{figure}
+}

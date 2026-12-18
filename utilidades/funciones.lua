@@ -66,90 +66,109 @@ local marcas = {
 }
 
 local fecha_mantto = {
-    dia = 19,
-    mes = 10,
+    dia = 8,
+    mes = 12,
     ano = 2026
 }
 
 f.variables = {
     caratula = {
-        edificio = "Felizia",
-        nro_informe = 61
+        edificio = "Hospital Apoyo Sullana II-2",
+        nro_informe = 71
     },
     fecha = fecha_mantto,
     descripcion = {
-        estaciones = "so",
-        sotano = {
-            ubicacion = "Sótano",
-            marca = marcas.sara.name,
-            modelo = marcas.sara.equi,
+        estaciones = "teaiaz",
+        terreno = {
+            ubicacion = "Terreno",
+            marca = marcas.nano.name,
+            modelo = marcas.nano.equi,
             tecnologia = tecnologias.FBA,
-            serie = 6372
+            serie = 1970
+        },
+        aisladores = {
+            ubicacion = "Aisladores",
+            marca = marcas.nano.name,
+            modelo = marcas.nano.equi,
+            tecnologia = tecnologias.FBA,
+            serie = 1971
         },
         azotea = {
             ubicacion = "Azotea",
-            marca = marcas.sara.name,
-            modelo = marcas.sara.equi,
+            marca = marcas.nano.name,
+            modelo = marcas.nano.equi,
             tecnologia = tecnologias.FBA,
-            serie = 8653
+            serie = 1972
         }
     },
     disponibilidad = {
-        unenlace = "",
-        sotano = {
+        enlace = "https://mega.io/es",
+        terreno = {
             station = "ED",
-            code = "CH05N",
-            location = "-",
+            code = "PI04N",
+            location = "10",
             inicio = {
-                dia = 05,
-                mes = 05,
-                ano = 2026
-            },
-            final = {
-                dia = 19,
-                mes = 10,
-                ano = 2026
-            },
-            tamano = 4.92,
-            ext_tam = "GB",
-            archivos = 12015,
-            carpetas = 0,
-            dispone = 100
-        },
-        azotea = {
-            station = "ED",
-            code = "JM61N",
-            location = "",
-            inicio = {
-                dia = 23,
-                mes = 04,
+                dia = 14,
+                mes = 5,
                 ano = 2026
             },
             final = fecha_mantto,
-            tamano = 4.71,
+            tamano = 8.11,
             ext_tam = "GB",
-            archivos = 8310,
-            carpetas = 0,
-            dispone = 69.8
+            archivos = 15008,
+            carpetas = 226,
+            dispone = 99.9
+        },
+        aisladores = {
+            station = "ED",
+            code = "PI04N",
+            location = "00",
+            inicio = {
+                dia = 14,
+                mes = 05,
+                ano = 2026
+            },
+            final = fecha_mantto,
+            tamano = 11.11,
+            ext_tam = "GB",
+            archivos = 20002,
+            carpetas = 236,
+            dispone = 99.9
+        },
+        azotea = {
+            station = "ED",
+            code = "PI04N",
+            location = "20",
+            inicio = {
+                dia = 14,
+                mes = 05,
+                ano = 2026
+            },
+            final = fecha_mantto,
+            tamano = 12.2,
+            ext_tam = "GB",
+            archivos = 19979,
+            carpetas = 232,
+            dispone = 100
         }
     },
     suministro = {
-        sotano = {
+        terreno = {
             fuente = {
-                marca = marcas.mean.name,
-                modelo = marcas.mean.mode,
-                capacidad = marcas.mean.capa,
-                vin = 229.4,
-                vout = 14.2,
-                areg = 0.7
+                marca = "MW Mean Well",
+                modelo = "MDR-40-12",
+                capacidad = "12V@40W",
+                vin = 219.6,
+                vout = 13.5,
+                areg = 0.0
             },
             controlador = {
                 marca = marcas.morning.name,
                 modelo = marcas.morning.mode,
                 capacidad = marcas.morning.capa,
-                vin = 14.1,
-                vbat = 13.8,
-                vcar = 13.9
+                vin = 13.49,
+                vbat = 13.46,
+                vcar = 13.46
             },
             bateria = {
                 marca = marcas.ritar.name,
@@ -157,117 +176,226 @@ f.variables = {
                 arreglo = "paralelo",
                 nro_bat = 2,
                 capa_tota = "12V / 24Ah",
-                vini = 13.2, -- 11:26
-                tdes = 27,
-                vfin = 12.7 -- 11:53
+                vini = 13.18, -- 10.30
+                tdes = 20,
+                vfin = 12.92 -- 10:50
             }
         },
-        azotea = {
+        aisladores = {
             fuente = {
-                marca = marcas.mean.name,
-                modelo = marcas.mean.mode_dice,
-                capacidad = marcas.mean.capa_dice,
-                vin = 229.6,
-                vout = 13.7,
-                areg = 0.2
+                marca = "MW Mean Well",
+                modelo = "MDR-40-12",
+                capacidad = "12V@40W",
+                vin = 220.3,
+                vout = 13.52,
+                areg = 0.02
             },
             controlador = {
                 marca = marcas.morning.name,
-                modelo = marcas.morning.mode_dice,
-                capacidad = marcas.morning.capa_dice,
-                vin = 13.7,
-                vbat = 13.7,
-                vcar = 13.7
+                modelo = marcas.morning.mode,
+                capacidad = marcas.morning.capa,
+                vin = 13.51,
+                vbat = 13.50,
+                vcar = 13.49
             },
             bateria = {
                 marca = marcas.ritar.name,
                 modelo = marcas.ritar.mode,
                 arreglo = "paralelo",
-                capa_tota = "24V / 12Ah",
-                vini = 13.6, --16.42,
-                tdes = 15,
-                vfin = 13.2 -- 16.57
+                nro_bat = 2,
+                capa_tota = "12V / 24Ah",
+                vini = 13.29, -- 11.51
+                tdes = 20,
+                vfin = 13.07 -- 12.01
+            }
+        },
+        azotea = {
+            fuente = {
+                marca = "MW Mean Well",
+                modelo = "MDR-40-12",
+                capacidad = "12V@40W",
+                vin = 220.4,
+                vout = 13.55,
+                areg = 0.05
+            },
+            controlador = {
+                marca = marcas.morning.name,
+                modelo = marcas.morning.mode,
+                capacidad = marcas.morning.capa,
+                vin = 13.53,
+                vbat = 13.50,
+                vcar = 13.50
+            },
+            bateria = {
+                marca = marcas.ritar.name,
+                modelo = marcas.ritar.mode,
+                arreglo = "paralelo",
+                nro_bat = 2,
+                capa_tota = "12V / 24Ah",
+                vini = 13.33, -- 12.50
+                tdes = 16,
+                vfin = 12.94 -- 13.06
             }
         }
     },
     sensor = {
-        onda = "Cuadrada",
-        sotano = {
+        onda = "Senoidal",
+        terreno = {
             offset = {
                 antes = {
                     chz = {
-                        max = -3263,
-                        min = -3781,
-                        ext = "cts"
+                        max = 11.74,
+                        min = 11.59,
+                        ext = "mg"
                     },
                     chn = {
-                        max = -30363,
-                        min = -30979,
-                        ext = "cts"
+                        max = 22.59,
+                        min = 22.52,
+                        ext = "mg"
                     },
                     che = {
-                        max = -14532,
-                        min = -15041,
-                        ext = "cts"
+                        max = 5.341,
+                        min = 5.277,
+                        ext = "mg"
                     }
                 },
                 despues = {
                     chz = {
-                        max = 279,
-                        min = -280,
-                        ext = "cts"
+                        max = 169.5,
+                        min = -42.66,
+                        ext = "ug"
                     },
                     chn = {
-                        max = 136,
-                        min = -201,
-                        ext = "cts"
+                        max = 36.50,
+                        min = -34.50,
+                        ext = "ug"
                     },
                     che = {
-                        max = 131,
-                        min = -132,
-                        ext = "cts"
+                        max = 29.00,
+                        min = -31.50,
+                        ext = "ug"
                     }
                 }
             },
             eficaz = {
-                extension = "cts",
+                extension = "ug",
                 antes = {
-                    chz = 518,
-                    chn = 616,
-                    che = 509,
+                    chz = 21.78,
+                    chn = 11.06,
+                    che = 9.946
                 },
                 despues = {
-                    chz = 559,
-                    chn = 337,
-                    che = 263
+                    chz = 22.88,
+                    chn = 10.12,
+                    che = 9.266
                 }
             },
             calibracion = {
                 vertical = {
                     cuentas = {
-                        max = 833565.92,
-                        min = -3408.16
+                        max = 849398,
+                        min = -859624
                     },
                     aceleracion = {
-                        amp = 193.712
+                        amp = 418.885
                     }
                 },
                 norte = {
                     cuentas = {
-                        max = 811546.33,
-                        min = -27705.75
+                        max = 864768,
+                        min = -831078
                     },
                     aceleracion = {
-                        amp = 196.211
+                        amp = 415.662
                     }
                 },
                 este = {
                     cuentas = {
-                        max = 820542.38,
-                        min = -12035.24
+                        max = 837269,
+                        min = -872932
                     },
                     aceleracion = {
-                        amp = 194.650
+                        amp = 419.179
+                    }
+                }
+            }
+        },
+        aisladores = {
+            offset = {
+                antes = {
+                    chz = {
+                        max = 13.71,
+                        min = 12.16,
+                        ext = "mg"
+                    },
+                    chn = {
+                        max = 15.96,
+                        min = 15.65,
+                        ext = "mg"
+                    },
+                    che = {
+                        max = -8.674,
+                        min = -8.986,
+                        ext = "mg"
+                    }
+                },
+                despues = {
+                    chz = {
+                        max = 626.5,
+                        min = -650.5,
+                        ext = "ug"
+                    },
+                    chn = {
+                        max = 154.0,
+                        min = -128.5,
+                        ext = "ug"
+                    },
+                    che = {
+                        max = 132.0,
+                        min = -145.5,
+                        ext = "ug"
+                    }
+                }
+            },
+            eficaz = {
+                extension = "ug",
+                antes = {
+                    chz = 181.4,
+                    chn = 40.65,
+                    che = 42.62
+                },
+                despues = {
+                    chz = 175.3,
+                    chn = 40.57,
+                    che = 41.29
+                }
+            },
+            calibracion = {
+                vertical = {
+                    cuentas = {
+                        max = 869501,
+                        min = -829684
+                    },
+                    aceleracion = {
+                        amp = 416.446
+                    }
+                },
+                norte = {
+                    cuentas = {
+                        max = 869786,
+                        min = -818497
+                    },
+                    aceleracion = {
+                        amp = 413.799
+                    }
+                },
+                este = {
+                    cuentas = {
+                        max = 816051,
+                        min = -863226
+                    },
+                    aceleracion = {
+                        amp = 411.599
                     }
                 }
             }
@@ -276,127 +404,148 @@ f.variables = {
             offset = {
                 antes = {
                     chz = {
-                        max = 1652594,
-                        min = 1651129,
-                        ext = "cts"
+                        max = 2.145,
+                        min = 1.417,
+                        ext = "mg"
                     },
                     chn = {
-                        max = 15305,
-                        min = 14187,
-                        ext = "cts"
+                        max = 5.293,
+                        min = 4.691,
+                        ext = "mg"
                     },
                     che = {
-                        max = -6831,
-                        min = -7911,
-                        ext = "cts"
+                        max = -162.5,
+                        min = -635.5,
+                        ext = "ug"
                     }
                 },
                 despues = {
                     chz = {
-                        max = 1077,
-                        min = -700,
-                        ext = "cts"
+                        max = 211.5,
+                        min = -181.0,
+                        ext = "ug"
                     },
                     chn = {
-                        max = 554,
-                        min = -524,
-                        ext = "cts"
+                        max = 273.0,
+                        min = -285.5,
+                        ext = "ug"
                     },
                     che = {
-                        max = 532,
-                        min = -553,
-                        ext = "cts"
+                        max = 409.4,
+                        min = 409.0,
+                        ext = "mg"
                     }
                 }
             },
             eficaz = {
-                extension = "cts",
+                extension = "ug",
                 antes = {
-                    chz = 1465,
-                    chn = 1118,
-                    che = 1080
+                    chz = 64.21,
+                    chn = 86.01,
+                    che = 74.49
                 },
                 despues = {
-                    chz = 1777,
-                    chn = 1078,
-                    che = 1085
+                    chz = 59.60,
+                    chn = 85.91,
+                    che = 73.20
                 }
             },
             calibracion = {
                 vertical = {
                     cuentas = {
-                        max = 1848961.01,
-                        min = 1652800.52
+                        max = 865847,
+                        min = -856546
                     },
                     aceleracion = {
-                        amp = 46.101
+                        amp = 422.182
                     }
                 },
                 norte = {
                     cuentas = {
-                        max = 624508.81,
-                        min = 13470.37
+                        max = 889300,
+                        min = -866672
                     },
                     aceleracion = {
-                        amp = 141.527
+                        amp = 430.413
                     }
                 },
                 este = {
                     cuentas = {
-                        max = 483095.13,
-                        min = -6400.26
+                        max = 862311,
+                        min = -861193
                     },
                     aceleracion = {
-                        amp = 115.510
+                        amp = 422.463
                     }
                 }
             }
         }
     },
     dispositivos = {
-        sotano = {
+        terreno = {
             interna = {
                 memoria = memorias.uno,
-                libre = 15526.67,
-                total = 15568.10,
-                extension = "MB"
+                libre = 7.4,
+                total = 7.4,
+                extension = "GB"
             },
             externa = {
-                memoria = memorias.dos,
-                libre = 25127.12,
-                total = 30463.36,
-                extension = "MB"
+                memoria = memorias.tres,
+                libre = 20.4,
+                total = 29.0,
+                extension = "GB"
+            }
+        },
+        aisladores = {
+            interna = {
+                memoria = memorias.uno,
+                libre = 7.4,
+                total = 7.4,
+                extension = "GB"
+            },
+            externa = {
+                memoria = memorias.tres,
+                libre = 17.1,
+                total = 29.0,
+                extension = "GB"
             }
         },
         azotea = {
             interna = {
                 memoria = memorias.uno,
-                libre = 16064.87,
-                total = 16079.91,
-                extension = "MB"
+                libre = 7.4,
+                total = 7.4,
+                extension = "GB"
             },
             externa = {
-                memoria = memorias.dos,
-                libre = 55787.45,
-                total = 60889.13,
-                extension = "MB"
+                memoria = memorias.tres,
+                libre = 15.9,
+                total = 28.8,
+                extension = "GB"
             }
         }
     },
     sistema = {
-        sotano = {
-            incertidumbre = "-",
-            satelites = 14,
-            latitud = 12.178410,
-            longitud = 77.000305,
-            altitud = 81.5
+        terreno = {
+            incertidumbre = 14.20,
+            satelites = 15,
+            latitud = 4.906754,
+            longitud = 80.724508,
+            altitud = 22
+        },
+        aisladores = {
+            incertidumbre = 6.10,
+            satelites = 15,
+            latitud = 4.906238,
+            longitud = 80.725662,
+            altitud = 110
         },
         azotea = {
-            incertidumbre = "NA",
-            satelites = 15,
-            latitud = 12.082298,
-            longitud = 77.049052,
-            altitud = 179.6
+            incertidumbre = 8.10,
+            satelites = 12,
+            latitud = 4.906350,
+            longitud = 80.725270,
+            altitud = 102
         }
     }
 }

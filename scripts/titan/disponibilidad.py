@@ -1,6 +1,22 @@
 import subprocess
 
-datos_sotano = r"C:\Users\Hyerson\Documents\Informes_Mantenimientos\RPMNTTO-2026-052__TorredelParque1\DataSotanoTorreparque1\Data\2026"
-datos_azotea = r"C:\Users\Hyerson\Documents\Informes_Mantenimientos\RPMNTTO-2026-052__TorredelParque1\DataAzoteaTorreparque1\Data"
+datos = {
+    "terreno": r"C:\Users\Hyerson\Documents\Informes_Mantenimientos\RPMNTTO-2026-071__HospitalSullana\EdificioHospitalSullana\Terreno\Datos",
+    "aisladores": r"C:\Users\Hyerson\Documents\Informes_Mantenimientos\RPMNTTO-2026-071__HospitalSullana\EdificioHospitalSullana\Aisladores\Datos",
+    "azotea": r"C:\Users\Hyerson\Documents\Informes_Mantenimientos\RPMNTTO-2026-071__HospitalSullana\EdificioHospitalSullana\Azotea\Datos"
+}
 
-subprocess.run(["obspy-scan", "--output", "disponibilidad.png", datos_azotea], check=True)
+canales = {
+    "*.HNZ",
+    "*.HNN",
+    "*.HNE"
+}
+
+argumentos = ["obspy-scan"]
+
+for canal in canales:
+    argumentos.extend(["--id", canal])
+
+argumentos.append(str(datos["azotea"]))
+
+subprocess.run(argumentos, check=True)

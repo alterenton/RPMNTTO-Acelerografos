@@ -52,7 +52,7 @@ HOJA_EVENTOS = "Muestra"
 # ------------------------------------------------------------
 
 CARPETA_DATOS = Path(
-    r"C:\Users\Hyerson\Documents\Informes_Mantenimientos\RPMNTTO-2026-061__Felizia\DataSotanoFelizia\Datos"
+    r"C:\Users\Hyerson\Documents\Informes_Mantenimientos\RPMNTTO-2026-071__HospitalSullana\EdificioHospitalSullana\Azotea\Datos"
 )
 
 
@@ -60,7 +60,7 @@ CARPETA_DATOS = Path(
 # CARPETA DE SALIDA
 # ------------------------------------------------------------
 
-CARPETA_SALIDA = Path(__file__).resolve().parent.parent / "ondas" / "sotano"
+CARPETA_SALIDA = Path(__file__).resolve().parent.parent / "ondas" / "azotea"
 
 CARPETA_SALIDA.mkdir(
     parents=True,

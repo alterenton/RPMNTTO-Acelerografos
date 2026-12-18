@@ -2,7 +2,7 @@ import obspy
 import numpy as np
 import matplotlib.pyplot as plt
 
-archivo_calibracion = r"C:\Users\Hyerson\Documents\GitHub\RPMNTTO-Acelerografos\scripts\titan\SI40N_titanSMA_1375_20260921_164428.seed"
+archivo_calibracion = r"C:\Users\Hyerson\Documents\Informes_Mantenimientos\RPMNTTO-2026-071__HospitalSullana\EdificioHospitalSullana\Azotea\Calibracion\null_titanSMA_1972_20261208_175513.seed"
 
 st = obspy.read(archivo_calibracion)
 
@@ -35,7 +35,7 @@ for ax, tr, i in zip(axes, st, "ZNE"):
         )
 
     texto = (
-            f"Canal: PE.SI30N.01.HN{i}\n"
+            f"Canal: {tr.id}\n"
             f"Frecuencia muestreo: {fs:.2f} Hz\n"
             f"Inicio: {inicio.strftime('%Y-%m-%d %H:%M:%S')} UTC\n"
             f"Fin: {fin.strftime('%Y-%m-%d %H:%M:%S')} UTC\n"

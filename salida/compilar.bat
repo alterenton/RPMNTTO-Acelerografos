@@ -1,1 +1,1 @@
-lualatex --interaction=errorstopmode -output-directory=salida main.tex
+latexmk -lualatex -outdir=salida main.tex
